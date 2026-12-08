@@ -1,0 +1,39 @@
+Lean (version 4.34.0-rc2, x86_64-w64-windows-gnu, commit 6a10ac8c22beadecabdbb0919c2b50214762f91d, Release)
+Compile ERHJointWindowAudit.lean
+Compile ERHMixedPrimes.lean
+Fresh import ERHJointWindowFresh.lean
+'ERHJointWindowAudit.squareParity' does not depend on any axioms
+'ERHJointWindowAudit.frobeniusArithmetic' does not depend on any axioms
+'ERHJointWindowAudit.parityEuler' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ERHJointWindowAudit.localCorrectionCleared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ERHJointWindowAudit.correctionThroughDegreeFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ERHJointWindowAudit.normParityUnique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ERHJointWindowAudit.poleBoundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ERHJointWindowAudit.firstCofactorGain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ERHJointWindowAudit.cofactorLine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ERHJointWindowAudit.residueLine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ERHJointWindowAudit.halfPeriodPhase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ERHJointWindowAudit.besselSpectralReal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fresh import ERHMixedPrimesFresh.lean
+ERHMixedPrimes.outerLarger : 1989 < 11 * 182
+ERHMixedPrimes.atomScale : 2000 * 182 < 1989 * 189
+ERHMixedPrimes.collarScale : 5 * 440 > 12 * 182
+ERHMixedPrimes.transferRate : 13967 * 63 < 55 * 16000
+ERHMixedPrimes.smoothRate : 501 * 2000 < 504 * 1989
+ERHMixedPrimes.roughAboveCollar : 440 < 501
+ERHMixedPrimes.mixedPartition (small large : Nat) (nonempty : 0 < small + large) :
+  large = 0 ∨ small = 0 ∨ small = 1 ∧ 0 < large ∨ 2 ≤ small ∧ 0 < large
+'ERHMixedPrimes.outerLarger' does not depend on any axioms
+'ERHMixedPrimes.atomScale' does not depend on any axioms
+'ERHMixedPrimes.collarScale' does not depend on any axioms
+'ERHMixedPrimes.transferRate' does not depend on any axioms
+'ERHMixedPrimes.smoothRate' does not depend on any axioms
+'ERHMixedPrimes.roughAboveCollar' does not depend on any axioms
+'ERHMixedPrimes.mixedPartition' depends on axioms: [propext, Classical.choice, Quot.sound]
+ERHMixedPrimes.fourthRootScale : 501 * 16 ^ 4 < 440 * 17 ^ 4
+ERHMixedPrimes.fourthRootCount : 183 * 4 ^ 4 < 15 ^ 4
+ERHMixedPrimes.remainingCoefficientRatio : 168 * 13 = 12 * 182
+'ERHMixedPrimes.fourthRootScale' does not depend on any axioms
+'ERHMixedPrimes.fourthRootCount' does not depend on any axioms
+'ERHMixedPrimes.remainingCoefficientRatio' does not depend on any axioms
+Both finite Lean replays passed.

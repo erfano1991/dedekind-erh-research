@@ -1,0 +1,1018 @@
+[
+  {
+    "path": "research/campaigns/erh-balanced-inverse-audit-20261206/BALANCED_INVERSE_FORM.md",
+    "archive_id": "erh-balanced-inverse-audit-20261206/BALANCED_INVERSE_FORM.md",
+    "scope": "companion research note",
+    "original_sha256": "86040615aa4df34799a160accc3f93e0a87850ac98bc3ef4c4f98c5be2c2710b",
+    "released_sha256": "62a686ad61d3628f5f92717efd83f1a5d69229677d8bc906fc3202d0b0353f26",
+    "bundled_references": [
+      "research/campaigns/erh-balanced-inverse-audit-20261206/COMPACT_SMOOTH_WEIGHT.md",
+      "research/campaigns/erh-frobenius-recurrence-audit-20261206/THETA_PRIME_CRITERION.md"
+    ],
+    "archive_references": [
+      "FINITE_WINDOW_DETERMINANT_GCD_AND_DUAL_ZERO_20261205.md"
+    ]
+  },
+  {
+    "path": "research/campaigns/erh-balanced-inverse-audit-20261206/COMPACT_SMOOTH_WEIGHT.md",
+    "archive_id": "erh-balanced-inverse-audit-20261206/COMPACT_SMOOTH_WEIGHT.md",
+    "scope": "companion research note",
+    "original_sha256": "606412b1147bf284634ffd651a7b4bf628abbace9110ec46b8d7bb85d72982a5",
+    "released_sha256": "1750560c24facc4e5083d4156d4de6533c71f3f9fa693442da5e526348979850",
+    "bundled_references": [
+      "research/campaigns/erh-frobenius-recurrence-audit-20261206/THETA_PRIME_CRITERION.md"
+    ],
+    "archive_references": []
+  },
+  {
+    "path": "research/campaigns/erh-direct-prime-simplified-20261208/AUXILIARY_PRIME_ENERGY.md",
+    "archive_id": "erh-direct-prime-simplified-20261208/AUXILIARY_PRIME_ENERGY.md",
+    "scope": "companion research note",
+    "original_sha256": "5c6becccf4ab59dddc4e30ff3d730d99ab2e25bf7718642e903877751056cf8e",
+    "released_sha256": "6f58b0883de0b54dce40973065cdd2bc366203982218fae717eb092546edf97f",
+    "bundled_references": [
+      "research/campaigns/erh-direct-prime-simplified-20261208/DIRECT_PRIME_CORE.md"
+    ],
+    "archive_references": []
+  },
+  {
+    "path": "research/campaigns/erh-direct-prime-simplified-20261208/COFACTOR_MASS_BARRIER.md",
+    "archive_id": "erh-direct-prime-simplified-20261208/COFACTOR_MASS_BARRIER.md",
+    "scope": "companion research note",
+    "original_sha256": "b4f6d81b97a6684db81245fdde66d573240609f1d664522b8642680a1af72aa5",
+    "released_sha256": "157e8a6643d034591b7f66eb693e2b108462caf9b9794b48679dc25e8e9ed6da",
+    "bundled_references": [
+      "research/campaigns/erh-direct-prime-simplified-20261208/DIRECT_PRIME_CORE.md"
+    ],
+    "archive_references": []
+  },
+  {
+    "path": "research/campaigns/erh-direct-prime-simplified-20261208/DIRECT_PRIME_CORE.md",
+    "archive_id": "erh-direct-prime-simplified-20261208/DIRECT_PRIME_CORE.md",
+    "scope": "companion research note",
+    "original_sha256": "c47fb25399c865382e23f476b3ef1f8f78498fc243a49c0f7b09440b79387be7",
+    "released_sha256": "7cd00b0d5ba7f4b7308f335281fe779a02cf44fd4e6be1369123f72d5c58bba3",
+    "bundled_references": [
+      "research/campaigns/erh-frobenius-recurrence-audit-20261206/THETA_PRIME_CRITERION.md",
+      "research/campaigns/erh-giant-marked-20261208/BALANCED_PRIME_COFACTOR.md",
+      "research/campaigns/erh-giant-marked-20261208/ENTIRE_POWER_ENDPOINT.md",
+      "research/campaigns/erh-smoothed-pair-cancellation-20261208/SMOOTH_LOG_DERIVATIVE.md"
+    ],
+    "archive_references": []
+  },
+  {
+    "path": "research/campaigns/erh-direct-prime-simplified-20261208/SIGNED_PRIME_OCCUPANCY.md",
+    "archive_id": "erh-direct-prime-simplified-20261208/SIGNED_PRIME_OCCUPANCY.md",
+    "scope": "companion research note",
+    "original_sha256": "6f288e5cc78ebe1c3cadc35a18858cf52787afd4d862c0e115067c960b87eeea",
+    "released_sha256": "be320a9e0734787e9d5f79ca61e02bbca8c7ffe20ac7426832083d18a8b27e2a",
+    "bundled_references": [
+      "research/campaigns/erh-direct-prime-simplified-20261208/DIRECT_PRIME_CORE.md",
+      "research/campaigns/erh-separated-prime-moments-20261208/POWER_SPARSE_UNMATCHED_PAIRS.md"
+    ],
+    "archive_references": []
+  },
+  {
+    "path": "research/campaigns/erh-fit-comparison-20261129-220726/MIXED_CUBIC_ARITHMETIC.md",
+    "archive_id": "erh-fit-comparison-20261129-220726/MIXED_CUBIC_ARITHMETIC.md",
+    "scope": "companion research note",
+    "original_sha256": "8d7b96f04abf6c7f5624ddccb82192f8bf0c01339fb0cee05bc18123e47f2e00",
+    "released_sha256": "f14f59db11d5f7efec4185cbd007894c9744091510e90477b67e2d462f6a6c3d",
+    "bundled_references": [],
+    "archive_references": []
+  },
+  {
+    "path": "research/campaigns/erh-fixed-coprime-inverse-20261207-164001/COPRIME_SQUAREFREE.md",
+    "archive_id": "erh-fixed-coprime-inverse-20261207-164001/COPRIME_SQUAREFREE.md",
+    "scope": "companion research note",
+    "original_sha256": "fd5d514ee1b353a2a0b2e242b78bec53730c48d489b73d40081dbc12970a1da8",
+    "released_sha256": "a6fdc1fa27d2a58d36677c0fcd57eb8fd8d1baa60450046414cfbd0bd14852ab",
+    "bundled_references": [
+      "research/campaigns/erh-balanced-inverse-audit-20261206/COMPACT_SMOOTH_WEIGHT.md",
+      "research/campaigns/erh-fixed-coprime-inverse-20261207-164001/INVERSE_MULTIPLIER.md",
+      "research/campaigns/erh-fixed-square-root-20261207-160340/THETA_SIGN_WINDOW.md",
+      "research/campaigns/erh-frobenius-recurrence-audit-20261206/THETA_PRIME_CRITERION.md",
+      "research/campaigns/erh-three-hour-audit-20261206-213823/COPRIME_SQUAREFREE_CORE.md",
+      "research/campaigns/erh-three-hour-audit-20261206-213823/IDEAL_COPRIME_INVERSE_PAIR.md"
+    ],
+    "archive_references": [
+      "CORRECTIVE_TAIL.md"
+    ]
+  },
+  {
+    "path": "research/campaigns/erh-fixed-coprime-inverse-20261207-164001/INVERSE_MULTIPLIER.md",
+    "archive_id": "erh-fixed-coprime-inverse-20261207-164001/INVERSE_MULTIPLIER.md",
+    "scope": "companion research note",
+    "original_sha256": "710db5b7d9321731cad9ce88c5d3fff8157c89de8ba910c446b7392c1953e099",
+    "released_sha256": "9e0270d784de5cd844e26fcc9a6087f95a45c1d3adfb62efbbfc976ac214d79e",
+    "bundled_references": [
+      "research/campaigns/erh-fixed-coprime-inverse-20261207-164001/COPRIME_SQUAREFREE.md",
+      "research/campaigns/erh-frobenius-recurrence-audit-20261206/THETA_PRIME_CRITERION.md",
+      "research/campaigns/erh-signed-primes-20261130-074809/SIGNED_PRIME_PULSE_CLEARING_20261130.md",
+      "research/campaigns/erh-three-hour-audit-20261206-213823/MONOMIAL_LIE_AND_GENERAL_ERH.md"
+    ],
+    "archive_references": []
+  },
+  {
+    "path": "research/campaigns/erh-fixed-square-root-20261207-160340/FIXED_PROFILE.md",
+    "archive_id": "erh-fixed-square-root-20261207-160340/FIXED_PROFILE.md",
+    "scope": "companion research note",
+    "original_sha256": "c0d0d9032976b8fea01c9d80db2328912fb38836636916058f9a9db594a45c9e",
+    "released_sha256": "799ce4a63dc91f9fc4ec04c3167c66b93c13ca349060313abf2a1e38316aad26",
+    "bundled_references": [
+      "research/campaigns/erh-fixed-square-root-20261207-160340/THETA_SIGN_WINDOW.md"
+    ],
+    "archive_references": [
+      "POWER_COFACTOR.md",
+      "SQUARE_ROOT_ARITHMETIC.md"
+    ]
+  },
+  {
+    "path": "research/campaigns/erh-fixed-square-root-20261207-160340/THETA_SIGN_WINDOW.md",
+    "archive_id": "erh-fixed-square-root-20261207-160340/THETA_SIGN_WINDOW.md",
+    "scope": "companion research note",
+    "original_sha256": "b9863d12c06250617955426f4773f523d992f80cee703cb8ce2c418ac0cf2d85",
+    "released_sha256": "b9863d12c06250617955426f4773f523d992f80cee703cb8ce2c418ac0cf2d85",
+    "bundled_references": [
+      "research/campaigns/erh-fixed-square-root-20261207-160340/FIXED_PROFILE.md",
+      "research/campaigns/erh-frobenius-recurrence-audit-20261206/THETA_PRIME_CRITERION.md",
+      "research/campaigns/erh-power-cofactor-20261207-154245/COMPLETION_WINDOW.md"
+    ],
+    "archive_references": []
+  },
+  {
+    "path": "lean/ERHJointWindowAudit.lean",
+    "archive_id": "erh-fixed-window-and-ideal-count-20261208/ERHJointWindowAudit.lean",
+    "scope": "finite Lean check",
+    "original_sha256": "9ccaf83b69fe6dbff8c5589e2ba7f3368b8bcbed595abeed1def35110340dd17",
+    "released_sha256": "9ccaf83b69fe6dbff8c5589e2ba7f3368b8bcbed595abeed1def35110340dd17",
+    "bundled_references": [],
+    "archive_references": []
+  },
+  {
+    "path": "lean/ERHJointWindowFresh.lean",
+    "archive_id": "erh-fixed-window-and-ideal-count-20261208/ERHJointWindowFresh.lean",
+    "scope": "finite Lean check",
+    "original_sha256": "3eee24db851a8a29b03f29feeba8024fdc20c1ce768b009c44bd27a8bfafd025",
+    "released_sha256": "3eee24db851a8a29b03f29feeba8024fdc20c1ce768b009c44bd27a8bfafd025",
+    "bundled_references": [],
+    "archive_references": []
+  },
+  {
+    "path": "research/campaigns/erh-fixed-window-and-ideal-count-20261208/FIXED_POSITIVE_WINDOWS.md",
+    "archive_id": "erh-fixed-window-and-ideal-count-20261208/FIXED_POSITIVE_WINDOWS.md",
+    "scope": "selected written research result",
+    "original_sha256": "4a6c353cb6f6d948642df56e5a38fe03385121d2d7f291daee57ac6b428d6a4a",
+    "released_sha256": "4a6c353cb6f6d948642df56e5a38fe03385121d2d7f291daee57ac6b428d6a4a",
+    "bundled_references": [
+      "research/campaigns/erh-fixed-square-root-20261207-160340/THETA_SIGN_WINDOW.md",
+      "research/campaigns/erh-fixed-window-and-ideal-count-20261208/JOINT_COFACTOR.md",
+      "research/campaigns/erh-fixed-window-and-ideal-count-20261208/UNTWISTED_POSITIVE_COUNTS.md",
+      "research/campaigns/erh-positive-ideal-count-20261208/POSITIVE_HEAT_COUNT.md",
+      "research/campaigns/erh-three-hour-audit-20261206-213823/HEIGHT_DENSITY_CUBIC.md"
+    ],
+    "archive_references": []
+  },
+  {
+    "path": "research/campaigns/erh-fixed-window-and-ideal-count-20261208/JOINT_COFACTOR.md",
+    "archive_id": "erh-fixed-window-and-ideal-count-20261208/JOINT_COFACTOR.md",
+    "scope": "companion research note",
+    "original_sha256": "19c2187913344fb65aa9818a26b33c964745d95b051d3c1f878962cedf78867b",
+    "released_sha256": "19c2187913344fb65aa9818a26b33c964745d95b051d3c1f878962cedf78867b",
+    "bundled_references": [
+      "research/campaigns/erh-fixed-window-and-ideal-count-20261208/FIXED_POSITIVE_WINDOWS.md",
+      "research/campaigns/erh-fixed-window-and-ideal-count-20261208/UNTWISTED_POSITIVE_COUNTS.md",
+      "research/campaigns/erh-positive-ideal-count-20261208/SHORT_SIGNED_REMAINDER.md"
+    ],
+    "archive_references": []
+  },
+  {
+    "path": "research/campaigns/erh-fixed-window-and-ideal-count-20261208/SIGNED_COFACTOR_MEAN.md",
+    "archive_id": "erh-fixed-window-and-ideal-count-20261208/SIGNED_COFACTOR_MEAN.md",
+    "scope": "companion research note",
+    "original_sha256": "ea49e68b08484275b3e4f88d57799942276f3e57a95b1c56f1b319fad5f0d121",
+    "released_sha256": "ea49e68b08484275b3e4f88d57799942276f3e57a95b1c56f1b319fad5f0d121",
+    "bundled_references": [
+      "research/campaigns/erh-fixed-coprime-inverse-20261207-164001/INVERSE_MULTIPLIER.md",
+      "research/campaigns/erh-fixed-square-root-20261207-160340/THETA_SIGN_WINDOW.md",
+      "research/campaigns/erh-fixed-window-and-ideal-count-20261208/FIXED_POSITIVE_WINDOWS.md",
+      "research/campaigns/erh-fixed-window-and-ideal-count-20261208/JOINT_COFACTOR.md",
+      "research/campaigns/erh-frobenius-recurrence-audit-20261206/THETA_PRIME_CRITERION.md"
+    ],
+    "archive_references": []
+  },
+  {
+    "path": "research/campaigns/erh-fixed-window-and-ideal-count-20261208/SINGLE_SQUAREFREE_ROW.md",
+    "archive_id": "erh-fixed-window-and-ideal-count-20261208/SINGLE_SQUAREFREE_ROW.md",
+    "scope": "selected written research result",
+    "original_sha256": "459cffca50752b1f82985800991b0b701ec1185e386eb68bcdb05b08113e656d",
+    "released_sha256": "0009acec30eb7e7be6e0228e477ba1a20329c92794ee2167c8113230c58e880f",
+    "bundled_references": [
+      "research/campaigns/erh-fixed-coprime-inverse-20261207-164001/INVERSE_MULTIPLIER.md",
+      "research/campaigns/erh-fixed-square-root-20261207-160340/THETA_SIGN_WINDOW.md",
+      "research/campaigns/erh-fixed-window-and-ideal-count-20261208/FIXED_POSITIVE_WINDOWS.md",
+      "research/campaigns/erh-fixed-window-and-ideal-count-20261208/SIGNED_COFACTOR_MEAN.md",
+      "research/campaigns/erh-fixed-window-and-ideal-count-20261208/TERM_SIGN_MASSES.md",
+      "research/campaigns/erh-fixed-window-and-ideal-count-20261208/UNTWISTED_POSITIVE_COUNTS.md",
+      "research/campaigns/erh-positive-ideal-count-20261208/SHORT_SIGNED_REMAINDER.md"
+    ],
+    "archive_references": []
+  },
+  {
+    "path": "research/campaigns/erh-fixed-window-and-ideal-count-20261208/TERM_SIGN_MASSES.md",
+    "archive_id": "erh-fixed-window-and-ideal-count-20261208/TERM_SIGN_MASSES.md",
+    "scope": "companion research note",
+    "original_sha256": "83f58be999578fe877d6e6332f4390ad8a50fca9f500ddbbc5490a286fe87972",
+    "released_sha256": "83f58be999578fe877d6e6332f4390ad8a50fca9f500ddbbc5490a286fe87972",
+    "bundled_references": [
+      "research/campaigns/erh-fixed-window-and-ideal-count-20261208/JOINT_COFACTOR.md",
+      "research/campaigns/erh-fixed-window-and-ideal-count-20261208/SIGNED_COFACTOR_MEAN.md",
+      "research/campaigns/erh-fixed-window-and-ideal-count-20261208/SINGLE_SQUAREFREE_ROW.md",
+      "research/campaigns/erh-frobenius-recurrence-audit-20261206/THETA_PRIME_CRITERION.md"
+    ],
+    "archive_references": []
+  },
+  {
+    "path": "research/campaigns/erh-fixed-window-and-ideal-count-20261208/UNTWISTED_POSITIVE_COUNTS.md",
+    "archive_id": "erh-fixed-window-and-ideal-count-20261208/UNTWISTED_POSITIVE_COUNTS.md",
+    "scope": "selected written research result",
+    "original_sha256": "b7f4448653c8cc40ca3e62165fb94ccc4c5449881e74c5052660eaa4842ec3ea",
+    "released_sha256": "b7f4448653c8cc40ca3e62165fb94ccc4c5449881e74c5052660eaa4842ec3ea",
+    "bundled_references": [
+      "research/campaigns/erh-frobenius-recurrence-audit-20261206/THETA_PRIME_CRITERION.md",
+      "research/campaigns/erh-positive-ideal-count-20261208/GENERAL_IDEAL_COUNT.md"
+    ],
+    "archive_references": []
+  },
+  {
+    "path": "research/campaigns/erh-frobenius-recurrence-audit-20261206/THETA_PRIME_CRITERION.md",
+    "archive_id": "erh-frobenius-recurrence-audit-20261206/THETA_PRIME_CRITERION.md",
+    "scope": "selected written research result",
+    "original_sha256": "1b48aca9afb3f2770f9faba4193172422debf3aab1fe14b615b120a8a63ef005",
+    "released_sha256": "bffe22d7d770ffd063f73110a127acef4ffbd34971a5431a383eff0e6ddef952",
+    "bundled_references": [
+      "research/campaigns/erh-fit-comparison-20261129-220726/MIXED_CUBIC_ARITHMETIC.md",
+      "research/campaigns/erh-signed-primes-20261130-074809/HOLTZ_FOURTH_POWER_SIGNED_TRANSFER_20261203.md"
+    ],
+    "archive_references": []
+  },
+  {
+    "path": "research/campaigns/erh-giant-marked-20261208/BALANCED_PRIME_COFACTOR.md",
+    "archive_id": "erh-giant-marked-20261208/BALANCED_PRIME_COFACTOR.md",
+    "scope": "companion research note",
+    "original_sha256": "917ee1c1b45e7d361a75967e04aa05f2a154a8b897a923b96007d779de31430e",
+    "released_sha256": "e88db3aa9f7ffb8c8eb282aaa067cbd84b94a9d6f496dc77ff8ffe849aa7124b",
+    "bundled_references": [
+      "research/campaigns/erh-giant-marked-20261208/ENTIRE_POWER_ENDPOINT.md"
+    ],
+    "archive_references": []
+  },
+  {
+    "path": "research/campaigns/erh-giant-marked-20261208/ENTIRE_POWER_ENDPOINT.md",
+    "archive_id": "erh-giant-marked-20261208/ENTIRE_POWER_ENDPOINT.md",
+    "scope": "companion research note",
+    "original_sha256": "da2e8c05a6d593c28939344209d285f2d76a3bd60ac05f43ca4f1f502f91d72d",
+    "released_sha256": "e7723130715fd932ef064017107344ea72ca33caacf014940fb9f8811880b974",
+    "bundled_references": [
+      "research/campaigns/erh-giant-marked-20261208/GIANT_PRIME_TRANSFER.md",
+      "research/campaigns/erh-giant-marked-20261208/GIANT_ZERO_RESIDUE.md"
+    ],
+    "archive_references": []
+  },
+  {
+    "path": "research/campaigns/erh-giant-marked-20261208/GIANT_PRIME_TRANSFER.md",
+    "archive_id": "erh-giant-marked-20261208/GIANT_PRIME_TRANSFER.md",
+    "scope": "companion research note",
+    "original_sha256": "da0a44991400791fbab4534547aecfe3ee82636de10764b2e8123794c97200a2",
+    "released_sha256": "5c48240020025905a1a320d2eaa112d83b7d6fb8c33639cf8960e8f9f1ea0002",
+    "bundled_references": [],
+    "archive_references": [
+      "ROUGH_SQUAREFREE_TRANSFER.md"
+    ]
+  },
+  {
+    "path": "research/campaigns/erh-giant-marked-20261208/GIANT_ZERO_RESIDUE.md",
+    "archive_id": "erh-giant-marked-20261208/GIANT_ZERO_RESIDUE.md",
+    "scope": "companion research note",
+    "original_sha256": "d9b592a9727087feb57bb29c006a233240122b53b9cf130378f824f5ceab8420",
+    "released_sha256": "854bb20b195a051f4d9727f52dcd7aec7a076dd00437102735c033fa4750db6b",
+    "bundled_references": [
+      "research/campaigns/erh-giant-marked-20261208/ENTIRE_POWER_ENDPOINT.md",
+      "research/campaigns/erh-giant-marked-20261208/GIANT_PRIME_TRANSFER.md"
+    ],
+    "archive_references": [
+      "GAUSSIAN_BLOCK_SIGN_MOMENTS.md"
+    ]
+  },
+  {
+    "path": "research/campaigns/erh-moving-cap-cancellation-20261208/MOVING_CAP_PAIRED_BLOCKS.md",
+    "archive_id": "erh-moving-cap-cancellation-20261208/MOVING_CAP_PAIRED_BLOCKS.md",
+    "scope": "companion research note",
+    "original_sha256": "b2c57d0cc79eadb26381e024b9092328d7813b6f8dcd97f9b13efe9000dbc562",
+    "released_sha256": "6cf682fdcc71a7279b00a3161ffddfb5f44f5a57d972fde038bf296072074d18",
+    "bundled_references": [
+      "research/campaigns/erh-split-prime-excursions-20261208/CUBIC_ZERO_DENSITY.md",
+      "research/campaigns/erh-split-prime-excursions-20261208/SHARP_ROW_INCREMENT.md"
+    ],
+    "archive_references": [
+      "SMOOTH_CUBIC_PRIME_SIEVE.md"
+    ]
+  },
+  {
+    "path": "research/campaigns/erh-near-linear-crossing-20261208/WEIGHTED_CROSSING.md",
+    "archive_id": "erh-near-linear-crossing-20261208/WEIGHTED_CROSSING.md",
+    "scope": "companion research note",
+    "original_sha256": "cfc8ae9129f804cca9190033b999a46148b66c0c39966fa005ce2102b43c3bbb",
+    "released_sha256": "41d607b34bf6cb0d9e1b249b3c50b43bf213385a851d75724ffca2106a891fad",
+    "bundled_references": [],
+    "archive_references": [
+      "CROSSING_MOMENTS.md",
+      "GALOIS_RANK_CRITERION.md",
+      "SHARP_DICKMAN_COFACTORS.md",
+      "SIGNED_DETERMINISTIC_PRIME_ROW.md",
+      "SPARSE_WINDOWS_FOR_DEDEKIND.md"
+    ]
+  },
+  {
+    "path": "research/campaigns/erh-odd-spectral-isolator-20261208/attained-edge-followup/ATTAINED_EDGE_WINDOWS.md",
+    "archive_id": "erh-odd-spectral-isolator-20261208/attained-edge-followup/ATTAINED_EDGE_WINDOWS.md",
+    "scope": "companion research note",
+    "original_sha256": "cd564fb85f65c3bb30bf22cdbd4db161c7bc505f9c1894a0c96807a4759d2fd9",
+    "released_sha256": "f9ed5d38b84ef9e28b3afdc9ddf8dbabf68d25e93b796d451ce344f4e06a93f5",
+    "bundled_references": [
+      "research/campaigns/erh-odd-spectral-isolator-20261208/RETAINED_POLE_TO_WINDOWS.md"
+    ],
+    "archive_references": []
+  },
+  {
+    "path": "research/campaigns/erh-odd-spectral-isolator-20261208/RETAINED_POLE_TO_WINDOWS.md",
+    "archive_id": "erh-odd-spectral-isolator-20261208/RETAINED_POLE_TO_WINDOWS.md",
+    "scope": "companion research note",
+    "original_sha256": "9c96d8b298f397fe3f58243925524d3b12e9095f47a9d81976e7f24b3bf73889",
+    "released_sha256": "1d3efd6e051a8bd58064b33eb6ec7b4805d9864fb1230a91e1d3796d0baa097f",
+    "bundled_references": [],
+    "archive_references": [
+      "DIRECT_ODD_SPECTRAL_ISOLATOR.md",
+      "DIRECT_SIGNED_LOW_ARCS.md",
+      "TWO_PRIME_CRITERION.md"
+    ]
+  },
+  {
+    "path": "research/campaigns/erh-positive-ideal-count-20261208/GENERAL_IDEAL_COUNT.md",
+    "archive_id": "erh-positive-ideal-count-20261208/GENERAL_IDEAL_COUNT.md",
+    "scope": "companion research note",
+    "original_sha256": "554123be6e0e935d5346a76a6c0cf3898ebe884738bd453135a7dd7fa516ab27",
+    "released_sha256": "554123be6e0e935d5346a76a6c0cf3898ebe884738bd453135a7dd7fa516ab27",
+    "bundled_references": [
+      "research/campaigns/erh-odd-spectral-isolator-20261208/RETAINED_POLE_TO_WINDOWS.md",
+      "research/campaigns/erh-positive-ideal-count-20261208/POSITIVE_HEAT_COUNT.md"
+    ],
+    "archive_references": []
+  },
+  {
+    "path": "research/campaigns/erh-positive-ideal-count-20261208/POSITIVE_HEAT_COUNT.md",
+    "archive_id": "erh-positive-ideal-count-20261208/POSITIVE_HEAT_COUNT.md",
+    "scope": "companion research note",
+    "original_sha256": "565c4e03bc18cdddd366c9614b0ae4a88e8e731929feb900393f52c6d90f8dcd",
+    "released_sha256": "565c4e03bc18cdddd366c9614b0ae4a88e8e731929feb900393f52c6d90f8dcd",
+    "bundled_references": [
+      "research/campaigns/erh-frobenius-recurrence-audit-20261206/THETA_PRIME_CRITERION.md",
+      "research/campaigns/erh-positive-ideal-count-20261208/GENERAL_IDEAL_COUNT.md"
+    ],
+    "archive_references": []
+  },
+  {
+    "path": "research/campaigns/erh-positive-ideal-count-20261208/SHORT_SIGNED_REMAINDER.md",
+    "archive_id": "erh-positive-ideal-count-20261208/SHORT_SIGNED_REMAINDER.md",
+    "scope": "companion research note",
+    "original_sha256": "07fa0b9d2932a0b3cb5a6f658dcd4a5758e4c01a3100018eecfb59481213593c",
+    "released_sha256": "07fa0b9d2932a0b3cb5a6f658dcd4a5758e4c01a3100018eecfb59481213593c",
+    "bundled_references": [
+      "research/campaigns/erh-positive-ideal-count-20261208/POSITIVE_HEAT_COUNT.md",
+      "research/campaigns/erh-split-prime-correlation-20261208/FOURTH_POWER_COFACTOR.md"
+    ],
+    "archive_references": []
+  },
+  {
+    "path": "research/campaigns/erh-power-cofactor-20261207-154245/COMPLETION_WINDOW.md",
+    "archive_id": "erh-power-cofactor-20261207-154245/COMPLETION_WINDOW.md",
+    "scope": "companion research note",
+    "original_sha256": "e1742a3c93331cb91365ee80fc2d45798f3f30730c4f7b52a7d2889e49bc77d3",
+    "released_sha256": "bb7e75cdd9ffe3e001f0bfb264e59109a4229709c25e67a2bedd1dc7b024efb7",
+    "bundled_references": [
+      "research/campaigns/erh-frobenius-recurrence-audit-20261206/THETA_PRIME_CRITERION.md"
+    ],
+    "archive_references": [
+      "CENTERED_DEDEKIND.md",
+      "POWER_COFACTOR.md"
+    ]
+  },
+  {
+    "path": "research/campaigns/erh-powerful-part-removal-20261208/POWERFUL_PART_REMOVAL.md",
+    "archive_id": "erh-powerful-part-removal-20261208/POWERFUL_PART_REMOVAL.md",
+    "scope": "selected written research result",
+    "original_sha256": "d48686807101268cca58ae4b45228715ea206e0e0461491c9b8a2c50010c46e1",
+    "released_sha256": "cac5ab7845cb92fc1496fd241c45c9a7eb8fb4ef23bdd84fb36d9f137e99cc0b",
+    "bundled_references": [
+      "research/campaigns/erh-direct-prime-simplified-20261208/AUXILIARY_PRIME_ENERGY.md",
+      "research/campaigns/erh-direct-prime-simplified-20261208/DIRECT_PRIME_CORE.md",
+      "research/campaigns/erh-powerful-part-removal-20261208/SQUAREFREE_CORE.md",
+      "research/campaigns/erh-signed-cell-logarithm-20261208/SIGNED_OCCUPANCY_GENERAL.md"
+    ],
+    "archive_references": []
+  },
+  {
+    "path": "research/campaigns/erh-powerful-part-removal-20261208/SMOOTH_SQUAREFREE_ORDERS.md",
+    "archive_id": "erh-powerful-part-removal-20261208/SMOOTH_SQUAREFREE_ORDERS.md",
+    "scope": "companion research note",
+    "original_sha256": "d29dd8a34c1560e4299094507e275c4e69ad8b7ed97822db3606457ea5304449",
+    "released_sha256": "112ea8dab28ffb265b6c307f418c080cdde70191364fa0aae366f79e93f66205",
+    "bundled_references": [
+      "research/campaigns/erh-direct-prime-simplified-20261208/DIRECT_PRIME_CORE.md",
+      "research/campaigns/erh-powerful-part-removal-20261208/SQUAREFREE_CORE.md"
+    ],
+    "archive_references": []
+  },
+  {
+    "path": "research/campaigns/erh-powerful-part-removal-20261208/SQUAREFREE_CORE.md",
+    "archive_id": "erh-powerful-part-removal-20261208/SQUAREFREE_CORE.md",
+    "scope": "companion research note",
+    "original_sha256": "157b7c10be47441900e9f1c453453e9c1321c2f7e01237fc1276ae32ec6e7d01",
+    "released_sha256": "1bed1e66e3c53139d6e9eb633ba07894ab8193e7f53875949ad2b51df11019b0",
+    "bundled_references": [
+      "research/campaigns/erh-direct-prime-simplified-20261208/COFACTOR_MASS_BARRIER.md",
+      "research/campaigns/erh-powerful-part-removal-20261208/POWERFUL_PART_REMOVAL.md",
+      "research/campaigns/erh-signed-cell-logarithm-20261208/DISTINCT_RESIDUAL_MOMENT.md"
+    ],
+    "archive_references": []
+  },
+  {
+    "path": "research/campaigns/erh-rough-prime-cancellation-20261207-110512/GROWING_ORDER_ROUGH_PRIME_BOUND.md",
+    "archive_id": "erh-rough-prime-cancellation-20261207-110512/GROWING_ORDER_ROUGH_PRIME_BOUND.md",
+    "scope": "companion research note",
+    "original_sha256": "9533c5fb3eb7e6ab1d67a92b9a5032281a8b39f9dce7428b3cb9be5d39ec9969",
+    "released_sha256": "ee60439f7df82672dade2acd281dab9595ec384892ac79a7fa0b82e8e8f158f8",
+    "bundled_references": [],
+    "archive_references": [
+      "ACTUAL_HIGH_ORDER_SIGN_MASS.md",
+      "BALANCED_SQUAREFREE_PRIME_FILTER.md"
+    ]
+  },
+  {
+    "path": "research/campaigns/erh-rough-prime-cancellation-20261207-110512/ISOLATED_RIGHTMOST_ZERO_TRANSFER.md",
+    "archive_id": "erh-rough-prime-cancellation-20261207-110512/ISOLATED_RIGHTMOST_ZERO_TRANSFER.md",
+    "scope": "companion research note",
+    "original_sha256": "88b64971e00973082f016b990a595ae646b4f2f0829361ad4c1d0c572ccb1d1c",
+    "released_sha256": "0591ab684fd8cc68fa6c9d5768548511de4073750b6e7a8381f0a9675aee40db",
+    "bundled_references": [
+      "research/campaigns/erh-rough-prime-cancellation-20261207-110512/GROWING_ORDER_ROUGH_PRIME_BOUND.md"
+    ],
+    "archive_references": []
+  },
+  {
+    "path": "research/campaigns/erh-separated-prime-moments-20261208/MOMENT_MATCHED_PRIME_WEIGHTS.md",
+    "archive_id": "erh-separated-prime-moments-20261208/MOMENT_MATCHED_PRIME_WEIGHTS.md",
+    "scope": "companion research note",
+    "original_sha256": "950c9b6fda3b8b792d772234d6bb02e7dba7de10407d36d9b778fd69eeb30b2a",
+    "released_sha256": "6f750cdc44dfecadaa62fdc872a82bdac7b734e78457fb081cc8ef78cbcdd729",
+    "bundled_references": [],
+    "archive_references": [
+      "SMOOTH_CUBIC_PRIME_SIEVE.md"
+    ]
+  },
+  {
+    "path": "research/campaigns/erh-separated-prime-moments-20261208/POWER_SPARSE_UNMATCHED_PAIRS.md",
+    "archive_id": "erh-separated-prime-moments-20261208/POWER_SPARSE_UNMATCHED_PAIRS.md",
+    "scope": "companion research note",
+    "original_sha256": "01fc0109ec5cfd8ef84b2a9955989042e6d819d76df583b7b9f26b31858ce97e",
+    "released_sha256": "229a1580e13f6941159dc6e936b22c6f87757665cc163c52b29cfdd6a57377d1",
+    "bundled_references": [
+      "research/campaigns/erh-moving-cap-cancellation-20261208/MOVING_CAP_PAIRED_BLOCKS.md",
+      "research/campaigns/erh-separated-prime-moments-20261208/MOMENT_MATCHED_PRIME_WEIGHTS.md",
+      "research/campaigns/erh-separated-prime-moments-20261208/UNEQUAL_GAUSSIAN_DETECTOR.md",
+      "research/campaigns/erh-split-prime-excursions-20261208/SHARP_ROW_INCREMENT.md"
+    ],
+    "archive_references": []
+  },
+  {
+    "path": "research/campaigns/erh-separated-prime-moments-20261208/UNEQUAL_GAUSSIAN_DETECTOR.md",
+    "archive_id": "erh-separated-prime-moments-20261208/UNEQUAL_GAUSSIAN_DETECTOR.md",
+    "scope": "companion research note",
+    "original_sha256": "f18cb9bc4f63749f6717d1ff5b133de8eb9b51e4ce1ce5f2f3f82f1485781a1f",
+    "released_sha256": "751c9d196900d3a39a5f811cbe3c637df8fd4e15250fdece147ce552c93aea6d",
+    "bundled_references": [
+      "research/campaigns/erh-frobenius-recurrence-audit-20261206/THETA_PRIME_CRITERION.md",
+      "research/campaigns/erh-separated-prime-moments-20261208/MOMENT_MATCHED_PRIME_WEIGHTS.md",
+      "research/campaigns/erh-smoothed-pair-cancellation-20261208/SMOOTH_LOG_DERIVATIVE.md"
+    ],
+    "archive_references": [
+      "FIXED_PRIMITIVE_LANDAU.md"
+    ]
+  },
+  {
+    "path": "research/campaigns/erh-sharp-prime-moment-20261207-113233/SHARP_PRIME_MOMENT_AND_WINDOW.md",
+    "archive_id": "erh-sharp-prime-moment-20261207-113233/SHARP_PRIME_MOMENT_AND_WINDOW.md",
+    "scope": "companion research note",
+    "original_sha256": "1dcb3798bfdd5fe8bfea1f46fe7dbc6d01dbb4d24a0fbf3156f4c886479f3343",
+    "released_sha256": "27f5e4212aab243b9e40bf7b6405f89add93a21cc03be2754c768fb948fa7e23",
+    "bundled_references": [
+      "research/campaigns/erh-frobenius-recurrence-audit-20261206/THETA_PRIME_CRITERION.md",
+      "research/campaigns/erh-three-hour-audit-20261206-213823/FIXED_RATIO_SIGN_CRITERION.md",
+      "research/campaigns/erh-three-hour-audit-20261206-213823/HEIGHT_DENSITY_CUBIC.md"
+    ],
+    "archive_references": [
+      "ACTUAL_HIGH_ORDER_SIGN_MASS.md",
+      "CONJUGATE_MELLIN_SLICE.md",
+      "ISOLATED_LINE_MOMENT.md"
+    ]
+  },
+  {
+    "path": "research/campaigns/erh-signed-cell-logarithm-20261208/DISTINCT_RESIDUAL_MOMENT.md",
+    "archive_id": "erh-signed-cell-logarithm-20261208/DISTINCT_RESIDUAL_MOMENT.md",
+    "scope": "companion research note",
+    "original_sha256": "ec48abea0ffe0aa0bac6fcae9aa83d147ace088b084f13a7c37fbed043b94b06",
+    "released_sha256": "c80e96a45a2ff5cf9c2f3a4f680475c5bafc1ed9703e3bc0c1e3f977fe653f09",
+    "bundled_references": [
+      "research/campaigns/erh-signed-cell-logarithm-20261208/SIGNED_OCCUPANCY_GENERAL.md"
+    ],
+    "archive_references": [
+      "DISTINCT_ATOM_MASS.md"
+    ]
+  },
+  {
+    "path": "research/campaigns/erh-signed-cell-logarithm-20261208/SIGNED_OCCUPANCY_GENERAL.md",
+    "archive_id": "erh-signed-cell-logarithm-20261208/SIGNED_OCCUPANCY_GENERAL.md",
+    "scope": "companion research note",
+    "original_sha256": "69b901ac0610945eb61f89c7ca7a21c6ddb729668f0053d6954156146d87f420",
+    "released_sha256": "d0e55a2929f15b81686c8a36392216e2cc50019732eb233bb840aa4fd35f5810",
+    "bundled_references": [
+      "research/campaigns/erh-direct-prime-simplified-20261208/AUXILIARY_PRIME_ENERGY.md",
+      "research/campaigns/erh-direct-prime-simplified-20261208/DIRECT_PRIME_CORE.md",
+      "research/campaigns/erh-direct-prime-simplified-20261208/SIGNED_PRIME_OCCUPANCY.md"
+    ],
+    "archive_references": []
+  },
+  {
+    "path": "research/campaigns/erh-signed-primes-20261130-074809/FINITE_WINDOW_POSITIVE_ANNIHILATION_20261130.md",
+    "archive_id": "erh-signed-primes-20261130-074809/FINITE_WINDOW_POSITIVE_ANNIHILATION_20261130.md",
+    "scope": "companion research note",
+    "original_sha256": "d4e15da1fc0304b19539f6328414f91fd8d134ede9ad4c244f0d2ae132c71b40",
+    "released_sha256": "bb56540df3272a1bcb818457b7ca79a93fb8713e6dd99bb4ecd0e45cb71839b6",
+    "bundled_references": [],
+    "archive_references": [
+      "FINITE_WINDOW_ARBITRARILY_LATE_INTERVALS_20261130.md",
+      "FINITE_WINDOW_LANDAU_AUDIT_20261130.md",
+      "FINITE_WINDOW_POSITIVE_HEIGHT_DAMPING_20261130.md",
+      "FiniteWindowIntervalAudit.lean",
+      "PositiveMaskAudit.lean",
+      "PositiveMaskAuditFresh.lean",
+      "UNSPLIT_INVERSE_SIGNED_PRIMITIVE_20261130.md"
+    ]
+  },
+  {
+    "path": "research/campaigns/erh-signed-primes-20261130-074809/HOLTZ_FOURTH_POWER_SIGNED_TRANSFER_20261203.md",
+    "archive_id": "erh-signed-primes-20261130-074809/HOLTZ_FOURTH_POWER_SIGNED_TRANSFER_20261203.md",
+    "scope": "companion research note",
+    "original_sha256": "32c20cfba220514deb5473e24d917af6465e80238937bfabeb1d4249f1b0efe9",
+    "released_sha256": "8e9df3dc3aa45fb0983da7bc4b13bd11c6190c04166b6f81a8ac65ffb157194a",
+    "bundled_references": [],
+    "archive_references": []
+  },
+  {
+    "path": "research/campaigns/erh-signed-primes-20261130-074809/SIGNED_PRIME_PULSE_CLEARING_20261130.md",
+    "archive_id": "erh-signed-primes-20261130-074809/SIGNED_PRIME_PULSE_CLEARING_20261130.md",
+    "scope": "companion research note",
+    "original_sha256": "8c7e21d863545ee076aa76a940b24d79116385b297b410d83dc0ea7d22fa8109",
+    "released_sha256": "8ad99232aae11ecac6549a3bef99c0ed17e9ff1d427647978c3e755620d4bb3e",
+    "bundled_references": [],
+    "archive_references": [
+      "SIGNED_PULSE_SHORT_THETA_TWIST_20261130.md"
+    ]
+  },
+  {
+    "path": "research/campaigns/erh-single-cofactor-endpoint-20261207-145301/ENDPOINT_ONE_COFACTOR.md",
+    "archive_id": "erh-single-cofactor-endpoint-20261207-145301/ENDPOINT_ONE_COFACTOR.md",
+    "scope": "selected written research result",
+    "original_sha256": "43edb63eebf4c9566aebccb973e4c73ccf823d96abd86e2df8ff2e16ac82374b",
+    "released_sha256": "33f0f437b10591a8772d7f8fcbfa8b92090ceb878db6a307a428269a140fa173",
+    "bundled_references": [
+      "research/campaigns/erh-frobenius-recurrence-audit-20261206/THETA_PRIME_CRITERION.md",
+      "research/campaigns/erh-terminal-cofactor-20261207-132344/GAUSSIAN_SCALE_ESTIMATE.md",
+      "research/campaigns/erh-three-hour-audit-20261206-213823/FIXED_RATIO_SIGN_CRITERION.md",
+      "research/campaigns/erh-three-hour-audit-20261206-213823/GENERAL_DEDEKIND_IDEAL_CRITERION.md",
+      "research/campaigns/erh-three-hour-audit-20261206-213823/HEIGHT_DENSITY_CUBIC.md"
+    ],
+    "archive_references": []
+  },
+  {
+    "path": "research/campaigns/erh-smoothed-pair-cancellation-20261208/SMOOTH_LOG_DERIVATIVE.md",
+    "archive_id": "erh-smoothed-pair-cancellation-20261208/SMOOTH_LOG_DERIVATIVE.md",
+    "scope": "companion research note",
+    "original_sha256": "d92fe37401a0a227eb47b503d9b5eba0c020367948ecb7a1a1484df8f1fa5e9d",
+    "released_sha256": "d3abb10b2c861d0631559d9bcb949e56dbc7639407e1127335389f7fb94f7e32",
+    "bundled_references": [
+      "research/campaigns/erh-split-prime-excursions-20261208/CUBIC_ZERO_DENSITY.md"
+    ],
+    "archive_references": [
+      "DIRECT_HECKE_DOUBLE_MELLIN_20261130.md",
+      "FIXED_PRIMITIVE_LANDAU.md"
+    ]
+  },
+  {
+    "path": "research/campaigns/erh-split-prime-correlation-20261208/FOURTH_POWER_COFACTOR.md",
+    "archive_id": "erh-split-prime-correlation-20261208/FOURTH_POWER_COFACTOR.md",
+    "scope": "companion research note",
+    "original_sha256": "4b0061fa7c496eb9e05ba06c2f473b07b79aff7aa64cec33927afe3863133d51",
+    "released_sha256": "6475c7b59bbd6102d96a8afc547b91e1d282ccd1aa121dc9c8f2781b9659e58a",
+    "bundled_references": [
+      "research/campaigns/erh-odd-spectral-isolator-20261208/RETAINED_POLE_TO_WINDOWS.md"
+    ],
+    "archive_references": [
+      "CENTERED_DEDEKIND.md",
+      "FIXED_COFACTOR_INVERSE.md",
+      "SIGNED_HECKE_COFACTORS.md"
+    ]
+  },
+  {
+    "path": "research/campaigns/erh-split-prime-excursions-20261208/CUBIC_ZERO_DENSITY.md",
+    "archive_id": "erh-split-prime-excursions-20261208/CUBIC_ZERO_DENSITY.md",
+    "scope": "companion research note",
+    "original_sha256": "353c32b7fc2af16ad458a3d225fa28aa2ca066b8740eb7128d9da6deff08e714",
+    "released_sha256": "9781951cc82984c90f3d20ee99089f4c69f252da010ed0132cd97728faa889b7",
+    "bundled_references": [],
+    "archive_references": []
+  },
+  {
+    "path": "research/campaigns/erh-split-prime-excursions-20261208/SHARP_ROW_INCREMENT.md",
+    "archive_id": "erh-split-prime-excursions-20261208/SHARP_ROW_INCREMENT.md",
+    "scope": "companion research note",
+    "original_sha256": "73325237dd78cc0d355c2d397bdbb4d0dad731d9349b6b1c7b978a7d91a47f04",
+    "released_sha256": "4aecbb7df12fd31299e89dc7a2f353f3a48cbf89cb1a3b1e05da36b99ce70850",
+    "bundled_references": [
+      "research/campaigns/erh-near-linear-crossing-20261208/WEIGHTED_CROSSING.md",
+      "research/campaigns/erh-split-prime-excursions-20261208/CUBIC_ZERO_DENSITY.md"
+    ],
+    "archive_references": []
+  },
+  {
+    "path": "research/campaigns/erh-squarefree-band-orders-20261208/DIRECT_LATE_WINDOWS.md",
+    "archive_id": "erh-squarefree-band-orders-20261208/DIRECT_LATE_WINDOWS.md",
+    "scope": "companion research note",
+    "original_sha256": "5a2a14aa2a64c46d52f2babc80ca6dc0b73268f9ecab9c75279ff4d126c8a377",
+    "released_sha256": "0015206e77aa521a65166b6b2d13fc1b13c064e75e674e0e9878bc4f9790ac0d",
+    "bundled_references": [
+      "research/campaigns/erh-odd-spectral-isolator-20261208/attained-edge-followup/ATTAINED_EDGE_WINDOWS.md",
+      "research/campaigns/erh-squarefree-band-orders-20261208/RIGHTMOST_LOW_ORDER.md"
+    ],
+    "archive_references": []
+  },
+  {
+    "path": "research/campaigns/erh-squarefree-band-orders-20261208/RIGHTMOST_LOW_ORDER.md",
+    "archive_id": "erh-squarefree-band-orders-20261208/RIGHTMOST_LOW_ORDER.md",
+    "scope": "companion research note",
+    "original_sha256": "f01071c283ac131b4aa039a4224815ce6757d86305b677c69b879de818790634",
+    "released_sha256": "3b8ab21d912e31e02fc89883da779cff712f8c08bcf1ead2c52afd605d8c0a25",
+    "bundled_references": [
+      "research/campaigns/erh-direct-prime-simplified-20261208/AUXILIARY_PRIME_ENERGY.md",
+      "research/campaigns/erh-powerful-part-removal-20261208/SMOOTH_SQUAREFREE_ORDERS.md",
+      "research/campaigns/erh-squarefree-band-orders-20261208/SIGNED_BAND_COUNT.md"
+    ],
+    "archive_references": []
+  },
+  {
+    "path": "research/campaigns/erh-squarefree-band-orders-20261208/SIGNED_BAND_COUNT.md",
+    "archive_id": "erh-squarefree-band-orders-20261208/SIGNED_BAND_COUNT.md",
+    "scope": "selected written research result",
+    "original_sha256": "de041d718e89584e4dbc53f6b346e7d153764ed5e4f0f6a8ae5e4b49dc68d0d5",
+    "released_sha256": "db01d9a7f1dbf10ed0d6bfadc57026b581c0adf3bbb1c2422cf40ae59004721f",
+    "bundled_references": [
+      "research/campaigns/erh-direct-prime-simplified-20261208/AUXILIARY_PRIME_ENERGY.md",
+      "research/campaigns/erh-powerful-part-removal-20261208/SMOOTH_SQUAREFREE_ORDERS.md"
+    ],
+    "archive_references": []
+  },
+  {
+    "path": "research/campaigns/erh-squarefree-pairs-and-rough-20261208/MATCHED_TRIPLE_GROUPS.md",
+    "archive_id": "erh-squarefree-pairs-and-rough-20261208/MATCHED_TRIPLE_GROUPS.md",
+    "scope": "companion research note",
+    "original_sha256": "63dff757875410ea1056539410ac11394909d89235ebc2bf5fa10d34e4670ac5",
+    "released_sha256": "1760c2969b5c607652617579659c24df4c99db5efc3ec664353ce4540a7cf2b0",
+    "bundled_references": [
+      "research/campaigns/erh-separated-prime-moments-20261208/POWER_SPARSE_UNMATCHED_PAIRS.md",
+      "research/campaigns/erh-squarefree-band-orders-20261208/SIGNED_BAND_COUNT.md",
+      "research/campaigns/erh-squarefree-pairs-and-rough-20261208/PRIME_CELL_PAIRS.md",
+      "research/campaigns/erh-squarefree-pairs-and-rough-20261208/ROUGH_CORE_AT_ZERO_BOUNDARY.md"
+    ],
+    "archive_references": []
+  },
+  {
+    "path": "research/campaigns/erh-squarefree-pairs-and-rough-20261208/PRIME_CELL_PAIRS.md",
+    "archive_id": "erh-squarefree-pairs-and-rough-20261208/PRIME_CELL_PAIRS.md",
+    "scope": "selected written research result",
+    "original_sha256": "b70ee3ddca421f8ad1764479fa2cca4ffeae1ae35e8281d59c2e3d334b42cc85",
+    "released_sha256": "cdc06ffdfe3e24f33895451d1e6aa36430afb3051e642847df0251779943d28d",
+    "bundled_references": [
+      "research/campaigns/erh-powerful-part-removal-20261208/SMOOTH_SQUAREFREE_ORDERS.md",
+      "research/campaigns/erh-separated-prime-moments-20261208/POWER_SPARSE_UNMATCHED_PAIRS.md",
+      "research/campaigns/erh-split-prime-excursions-20261208/SHARP_ROW_INCREMENT.md",
+      "research/campaigns/erh-squarefree-band-orders-20261208/SIGNED_BAND_COUNT.md"
+    ],
+    "archive_references": []
+  },
+  {
+    "path": "research/campaigns/erh-squarefree-pairs-and-rough-20261208/ROUGH_CORE_AT_ZERO_BOUNDARY.md",
+    "archive_id": "erh-squarefree-pairs-and-rough-20261208/ROUGH_CORE_AT_ZERO_BOUNDARY.md",
+    "scope": "companion research note",
+    "original_sha256": "f496e973cf35d8b467e891d85ff0c1f67116989874e14bf82fcebdf1cb3ea4ba",
+    "released_sha256": "348be90b15cd1578f2cf445a2c227d845b8fba2b13b0e4647d2684b6870a0cc2",
+    "bundled_references": [
+      "research/campaigns/erh-powerful-part-removal-20261208/SMOOTH_SQUAREFREE_ORDERS.md",
+      "research/campaigns/erh-squarefree-band-orders-20261208/DIRECT_LATE_WINDOWS.md",
+      "research/campaigns/erh-squarefree-band-orders-20261208/RIGHTMOST_LOW_ORDER.md",
+      "research/campaigns/erh-squarefree-pairs-and-rough-20261208/PRIME_CELL_PAIRS.md"
+    ],
+    "archive_references": []
+  },
+  {
+    "path": "research/campaigns/erh-squarefree-pairs-and-rough-20261208/SECTORS_AND_REMAINDER.md",
+    "archive_id": "erh-squarefree-pairs-and-rough-20261208/SECTORS_AND_REMAINDER.md",
+    "scope": "selected written research result",
+    "original_sha256": "f34c563994f24feee5ae0397e6023a36f5d9faeeb9cb0a8567826b725844c8fe",
+    "released_sha256": "43d0da7bfd6a6af4a1f5c82ab4c35fc6ecae2bf57385a485d7007aad18826404",
+    "bundled_references": [
+      "research/campaigns/erh-squarefree-band-orders-20261208/DIRECT_LATE_WINDOWS.md",
+      "research/campaigns/erh-squarefree-pairs-and-rough-20261208/MATCHED_TRIPLE_GROUPS.md",
+      "research/campaigns/erh-squarefree-pairs-and-rough-20261208/PRIME_CELL_PAIRS.md",
+      "research/campaigns/erh-squarefree-pairs-and-rough-20261208/ROUGH_CORE_AT_ZERO_BOUNDARY.md"
+    ],
+    "archive_references": []
+  },
+  {
+    "path": "research/campaigns/erh-terminal-cofactor-20261207-132344/GAUSSIAN_SCALE_ESTIMATE.md",
+    "archive_id": "erh-terminal-cofactor-20261207-132344/GAUSSIAN_SCALE_ESTIMATE.md",
+    "scope": "companion research note",
+    "original_sha256": "21b6d37eb5a69618d3486e39f4a1b361c5954d4602009cbd896ebaba2a8b90ff",
+    "released_sha256": "3b47814dc6267501c069ef7b52d23b7c675d20ac5afe4669aa1cb32b99420bfb",
+    "bundled_references": [
+      "research/campaigns/erh-frobenius-recurrence-audit-20261206/THETA_PRIME_CRITERION.md",
+      "research/campaigns/erh-sharp-prime-moment-20261207-113233/SHARP_PRIME_MOMENT_AND_WINDOW.md",
+      "research/campaigns/erh-terminal-cofactor-20261207-132344/SHORT_COFACTOR_RESPONSE.md"
+    ],
+    "archive_references": []
+  },
+  {
+    "path": "research/campaigns/erh-terminal-cofactor-20261207-132344/SHORT_COFACTOR_RESPONSE.md",
+    "archive_id": "erh-terminal-cofactor-20261207-132344/SHORT_COFACTOR_RESPONSE.md",
+    "scope": "companion research note",
+    "original_sha256": "fd9f4cfbce1a7a624357deb2b42fbc9fd98e78d5981037c97cf6e86ea4e36833",
+    "released_sha256": "8c253f78ad53bd58e4b47b749507f8445bbf3f6acf712a731a1d182aa11f3035",
+    "bundled_references": [
+      "research/campaigns/erh-frobenius-recurrence-audit-20261206/THETA_PRIME_CRITERION.md",
+      "research/campaigns/erh-three-hour-audit-20261206-213823/HEIGHT_DENSITY_CUBIC.md",
+      "research/campaigns/erh-three-hour-audit-20261206-213823/POSITIVE_ISOLATION_AND_SEMIPRIME_SIGNAL.md"
+    ],
+    "archive_references": [
+      "COFACTOR_LOCALIZATION.md",
+      "COPRIME_COMPOSITE_VARIANCE.md",
+      "WINDOW_TEST.md"
+    ]
+  },
+  {
+    "path": "research/campaigns/erh-three-hour-audit-20261206-213823/COPRIME_SQUAREFREE_CORE.md",
+    "archive_id": "erh-three-hour-audit-20261206-213823/COPRIME_SQUAREFREE_CORE.md",
+    "scope": "companion research note",
+    "original_sha256": "01b6905c815cc48be41918de20b5a170f4b9190a9a243b198c27fd7623307c11",
+    "released_sha256": "a8aabf785da304d44839ab2075af791801b7136bae03165886f78299b6845610",
+    "bundled_references": [
+      "research/campaigns/erh-three-hour-audit-20261206-213823/PURE_SQUAREFREE_BALANCE.md"
+    ],
+    "archive_references": []
+  },
+  {
+    "path": "research/campaigns/erh-three-hour-audit-20261206-213823/CUBEFREE_CM_MOMENT.md",
+    "archive_id": "erh-three-hour-audit-20261206-213823/CUBEFREE_CM_MOMENT.md",
+    "scope": "companion research note",
+    "original_sha256": "47c775bdaff6ff594bc02a35c31f17525756edf3c46a1535f856e70862739cba",
+    "released_sha256": "47c775bdaff6ff594bc02a35c31f17525756edf3c46a1535f856e70862739cba",
+    "bundled_references": [
+      "research/campaigns/erh-three-hour-audit-20261206-213823/HEIGHT_DENSITY_CUBIC.md"
+    ],
+    "archive_references": []
+  },
+  {
+    "path": "research/campaigns/erh-three-hour-audit-20261206-213823/EXPLICIT_FORMULA_AND_POLES.md",
+    "archive_id": "erh-three-hour-audit-20261206-213823/EXPLICIT_FORMULA_AND_POLES.md",
+    "scope": "companion research note",
+    "original_sha256": "a2c4136edb1cc1f7e6d1ab501fe40a6579b45df74d21149e0ad75090e75f16e4",
+    "released_sha256": "4194af7bae5f0d1be783dc37673fd549525d083f715c4d675d53780a0e9df0ec",
+    "bundled_references": [
+      "research/campaigns/erh-frobenius-recurrence-audit-20261206/THETA_PRIME_CRITERION.md",
+      "research/campaigns/erh-three-hour-audit-20261206-213823/PURE_SQUAREFREE_BALANCE.md"
+    ],
+    "archive_references": [
+      "DIRECT_HECKE_TERMINAL_ARITHMETIC_20261130.md"
+    ]
+  },
+  {
+    "path": "research/campaigns/erh-three-hour-audit-20261206-213823/FIXED_RATIO_SIGN_CRITERION.md",
+    "archive_id": "erh-three-hour-audit-20261206-213823/FIXED_RATIO_SIGN_CRITERION.md",
+    "scope": "companion research note",
+    "original_sha256": "529693814df292bd123b32968dbca77113c21abe230c7bef576427659362cc61",
+    "released_sha256": "da290673d234cf0d27c26bed7825dbdc41b7e86345069b0ff6ce01f715f27463",
+    "bundled_references": [
+      "research/campaigns/erh-frobenius-recurrence-audit-20261206/THETA_PRIME_CRITERION.md",
+      "research/campaigns/erh-signed-primes-20261130-074809/FINITE_WINDOW_POSITIVE_ANNIHILATION_20261130.md",
+      "research/campaigns/erh-three-hour-audit-20261206-213823/COPRIME_SQUAREFREE_CORE.md",
+      "research/campaigns/erh-three-hour-audit-20261206-213823/EXPLICIT_FORMULA_AND_POLES.md",
+      "research/campaigns/erh-three-hour-audit-20261206-213823/HEIGHT_DENSITY_CUBIC.md"
+    ],
+    "archive_references": []
+  },
+  {
+    "path": "research/campaigns/erh-three-hour-audit-20261206-213823/GENERAL_DEDEKIND_IDEAL_CRITERION.md",
+    "archive_id": "erh-three-hour-audit-20261206-213823/GENERAL_DEDEKIND_IDEAL_CRITERION.md",
+    "scope": "selected written research result",
+    "original_sha256": "2b2f19c76510b31b43f0d973647c3cc7e5a4a87bd871199de647276773b6f58e",
+    "released_sha256": "2b2f19c76510b31b43f0d973647c3cc7e5a4a87bd871199de647276773b6f58e",
+    "bundled_references": [
+      "research/campaigns/erh-three-hour-audit-20261206-213823/IDEAL_COPRIME_INVERSE_PAIR.md",
+      "research/campaigns/erh-three-hour-audit-20261206-213823/POSITIVE_ISOLATION_AND_SEMIPRIME_SIGNAL.md"
+    ],
+    "archive_references": []
+  },
+  {
+    "path": "research/campaigns/erh-three-hour-audit-20261206-213823/HEIGHT_DENSITY_CUBIC.md",
+    "archive_id": "erh-three-hour-audit-20261206-213823/HEIGHT_DENSITY_CUBIC.md",
+    "scope": "companion research note",
+    "original_sha256": "ba1a20d14b9f68d0b9f4511db5f16c282fe928f4a9d379e99faa6b22f3cac7ff",
+    "released_sha256": "89d9f7266ed5132a63f33e5231daeba05cd687efb82cf80a57d7805d8752824a",
+    "bundled_references": [
+      "research/campaigns/erh-three-hour-audit-20261206-213823/PRIME_TWIST_BOX_SELECTION.md"
+    ],
+    "archive_references": []
+  },
+  {
+    "path": "research/campaigns/erh-three-hour-audit-20261206-213823/IDEAL_COPRIME_INVERSE_PAIR.md",
+    "archive_id": "erh-three-hour-audit-20261206-213823/IDEAL_COPRIME_INVERSE_PAIR.md",
+    "scope": "selected written research result",
+    "original_sha256": "4581246100163aeeee830a082089af718c4e44f29c2a37c5e419a369fc2a8c9f",
+    "released_sha256": "4581246100163aeeee830a082089af718c4e44f29c2a37c5e419a369fc2a8c9f",
+    "bundled_references": [
+      "research/campaigns/erh-three-hour-audit-20261206-213823/COPRIME_SQUAREFREE_CORE.md",
+      "research/campaigns/erh-three-hour-audit-20261206-213823/CUBEFREE_CM_MOMENT.md",
+      "research/campaigns/erh-three-hour-audit-20261206-213823/FIXED_RATIO_SIGN_CRITERION.md",
+      "research/campaigns/erh-three-hour-audit-20261206-213823/HEIGHT_DENSITY_CUBIC.md",
+      "research/campaigns/erh-three-hour-audit-20261206-213823/PURE_SQUAREFREE_BALANCE.md"
+    ],
+    "archive_references": []
+  },
+  {
+    "path": "research/campaigns/erh-three-hour-audit-20261206-213823/MONOMIAL_LIE_AND_GENERAL_ERH.md",
+    "archive_id": "erh-three-hour-audit-20261206-213823/MONOMIAL_LIE_AND_GENERAL_ERH.md",
+    "scope": "companion research note",
+    "original_sha256": "56ba65577d016e38e20ec3d6dfce4e60552222905e931575fe8dfe0a906baeba",
+    "released_sha256": "1ab9b1276d8fe916bcc06d26ddc84caa60b9f605a230d0e9e50599a771f9c30e",
+    "bundled_references": [
+      "research/campaigns/erh-signed-primes-20261130-074809/SIGNED_PRIME_PULSE_CLEARING_20261130.md",
+      "research/campaigns/erh-three-hour-audit-20261206-213823/COPRIME_SQUAREFREE_CORE.md"
+    ],
+    "archive_references": []
+  },
+  {
+    "path": "research/campaigns/erh-three-hour-audit-20261206-213823/POSITIVE_ISOLATION_AND_SEMIPRIME_SIGNAL.md",
+    "archive_id": "erh-three-hour-audit-20261206-213823/POSITIVE_ISOLATION_AND_SEMIPRIME_SIGNAL.md",
+    "scope": "companion research note",
+    "original_sha256": "091ef2a8586e1a7e00a69aae39fe7926729f4016c015b06d731cb5e21aeae567",
+    "released_sha256": "091ef2a8586e1a7e00a69aae39fe7926729f4016c015b06d731cb5e21aeae567",
+    "bundled_references": [
+      "research/campaigns/erh-three-hour-audit-20261206-213823/COPRIME_SQUAREFREE_CORE.md",
+      "research/campaigns/erh-three-hour-audit-20261206-213823/EXPLICIT_FORMULA_AND_POLES.md",
+      "research/campaigns/erh-three-hour-audit-20261206-213823/FIXED_RATIO_SIGN_CRITERION.md",
+      "research/campaigns/erh-three-hour-audit-20261206-213823/HEIGHT_DENSITY_CUBIC.md",
+      "research/campaigns/erh-three-hour-audit-20261206-213823/IDEAL_COPRIME_INVERSE_PAIR.md",
+      "research/campaigns/erh-three-hour-audit-20261206-213823/SEMIPRIME_RESIDUE_TEST.md"
+    ],
+    "archive_references": []
+  },
+  {
+    "path": "research/campaigns/erh-three-hour-audit-20261206-213823/PRIME_TWIST_BOX_SELECTION.md",
+    "archive_id": "erh-three-hour-audit-20261206-213823/PRIME_TWIST_BOX_SELECTION.md",
+    "scope": "companion research note",
+    "original_sha256": "2fbaabcd0396b9645d6bc1ed3d7b96ad720989b1696ff7de217bbae00896dfac",
+    "released_sha256": "4730916c3965b8b3c4ddf76b2b865c79ea76cbd29ee9cd0c5e924f03ee0424cd",
+    "bundled_references": [],
+    "archive_references": [
+      "MIXED_PRIME_TWIST_AVOIDANCE.md",
+      "QUADRATIC_TWIST_SELECTION_AND_RELEASE_AUDIT_20261206.md"
+    ]
+  },
+  {
+    "path": "research/campaigns/erh-three-hour-audit-20261206-213823/PURE_SQUAREFREE_BALANCE.md",
+    "archive_id": "erh-three-hour-audit-20261206-213823/PURE_SQUAREFREE_BALANCE.md",
+    "scope": "companion research note",
+    "original_sha256": "be725e52a54c8ac348fcc9b93dcc145084a4f19ac1ebda84b9f6ba671b198386",
+    "released_sha256": "5f6a63281ff66aca3adf7386f152a79a641c297a86c37ce47c4d571e4efba1db",
+    "bundled_references": [
+      "research/campaigns/erh-balanced-inverse-audit-20261206/BALANCED_INVERSE_FORM.md",
+      "research/campaigns/erh-balanced-inverse-audit-20261206/COMPACT_SMOOTH_WEIGHT.md",
+      "research/campaigns/erh-signed-primes-20261130-074809/SIGNED_PRIME_PULSE_CLEARING_20261130.md"
+    ],
+    "archive_references": []
+  },
+  {
+    "path": "research/campaigns/erh-three-hour-audit-20261206-213823/SEMIPRIME_RESIDUE_TEST.md",
+    "archive_id": "erh-three-hour-audit-20261206-213823/SEMIPRIME_RESIDUE_TEST.md",
+    "scope": "companion research note",
+    "original_sha256": "4ed931e5bf368ecec98ca31dc942ffd0cec745b6f4fbb5db04089d7187f4a129",
+    "released_sha256": "915420fb9ca465450d67ba8aa0b9962e5080b73feec0f74ea709b9093edc0738",
+    "bundled_references": [
+      "research/campaigns/erh-three-hour-audit-20261206-213823/COPRIME_SQUAREFREE_CORE.md",
+      "research/campaigns/erh-three-hour-audit-20261206-213823/EXPLICIT_FORMULA_AND_POLES.md"
+    ],
+    "archive_references": []
+  },
+  {
+    "path": "research/campaigns/erh-unbalanced-mixed-primes-20261208/AUXILIARY_FREE_TRANSFER.md",
+    "archive_id": "erh-unbalanced-mixed-primes-20261208/AUXILIARY_FREE_TRANSFER.md",
+    "scope": "selected written research result",
+    "original_sha256": "5dae8af59133c314ceb97c185cdefc8a13a4ea99d1760e340446a5550a4eb889",
+    "released_sha256": "68813343e6c5988d899eb0eb0420947b221620123ea314927bcc0794ad955257",
+    "bundled_references": [
+      "research/campaigns/erh-direct-prime-simplified-20261208/DIRECT_PRIME_CORE.md",
+      "research/campaigns/erh-giant-marked-20261208/ENTIRE_POWER_ENDPOINT.md",
+      "research/campaigns/erh-powerful-part-removal-20261208/POWERFUL_PART_REMOVAL.md"
+    ],
+    "archive_references": []
+  },
+  {
+    "path": "lean/ERHMixedPrimes.lean",
+    "archive_id": "erh-unbalanced-mixed-primes-20261208/ERHMixedPrimes.lean",
+    "scope": "finite Lean check",
+    "original_sha256": "457f669a99c78b61f439111f51a016db46d1339fadfc7e90b341fa7cc2ba8bec",
+    "released_sha256": "863f30e7b86432665127e4ccdad8af9b008f1fd90ea4f8e2cb279294cbe5e5e2",
+    "bundled_references": [],
+    "archive_references": []
+  },
+  {
+    "path": "lean/ERHMixedPrimesFresh.lean",
+    "archive_id": "erh-unbalanced-mixed-primes-20261208/ERHMixedPrimesFresh.lean",
+    "scope": "finite Lean check",
+    "original_sha256": "823c380241d54e1c3e0b1b136c96e30e17addc17d86ca736c2358d8b6fc9522c",
+    "released_sha256": "a9f06b6df66748a20ec2a4d4223ec5405e545eabb2fb21d6198ad04462e077ca",
+    "bundled_references": [],
+    "archive_references": []
+  },
+  {
+    "path": "research/campaigns/erh-unbalanced-mixed-primes-20261208/FINITE_MIXED_LAYERS.md",
+    "archive_id": "erh-unbalanced-mixed-primes-20261208/FINITE_MIXED_LAYERS.md",
+    "scope": "selected written research result",
+    "original_sha256": "fc97d14c4966961648084d485da28d6cac715136d5b8a1fdeb16aa7cde055139",
+    "released_sha256": "cc6ae5aa0995d7ef7fac9be503410aae3829366c4ecec209eec2d3d0ae0d93fa",
+    "bundled_references": [
+      "research/campaigns/erh-unbalanced-mixed-primes-20261208/AUXILIARY_FREE_TRANSFER.md",
+      "research/campaigns/erh-unbalanced-mixed-primes-20261208/FIRST_MIXED_LAYER.md",
+      "research/campaigns/erh-unbalanced-mixed-primes-20261208/ROUGH_RESIDUE_SHARE.md",
+      "research/campaigns/erh-unbalanced-mixed-primes-20261208/SIGNED_SMOOTH_AND_MIXED.md"
+    ],
+    "archive_references": []
+  },
+  {
+    "path": "research/campaigns/erh-unbalanced-mixed-primes-20261208/FIRST_MIXED_LAYER.md",
+    "archive_id": "erh-unbalanced-mixed-primes-20261208/FIRST_MIXED_LAYER.md",
+    "scope": "companion research note",
+    "original_sha256": "7e9ed6fb00d9e2846ab89b127340ca23f9541e1be543b4d82fb10059614a8338",
+    "released_sha256": "d8d144ba174b303815f3ec53b759466877c3534fb99e4ca2a2c300378efce3a9",
+    "bundled_references": [
+      "research/campaigns/erh-unbalanced-mixed-primes-20261208/AUXILIARY_FREE_TRANSFER.md",
+      "research/campaigns/erh-unbalanced-mixed-primes-20261208/ROUGH_RESIDUE_SHARE.md"
+    ],
+    "archive_references": []
+  },
+  {
+    "path": "research/campaigns/erh-unbalanced-mixed-primes-20261208/ROUGH_RESIDUE_SHARE.md",
+    "archive_id": "erh-unbalanced-mixed-primes-20261208/ROUGH_RESIDUE_SHARE.md",
+    "scope": "selected written research result",
+    "original_sha256": "611c27376437ea2f52277aef4501a582744b9c03c41d3d25f7023f4caac7fc98",
+    "released_sha256": "b30c1d4e0cb0d3b10e95e541feb72716ce8a32ae2e59bc7cf607ee3aadbeddfb",
+    "bundled_references": [
+      "research/campaigns/erh-rough-prime-cancellation-20261207-110512/ISOLATED_RIGHTMOST_ZERO_TRANSFER.md",
+      "research/campaigns/erh-unbalanced-mixed-primes-20261208/AUXILIARY_FREE_TRANSFER.md"
+    ],
+    "archive_references": []
+  },
+  {
+    "path": "research/campaigns/erh-unbalanced-mixed-primes-20261208/SIGNED_SMOOTH_AND_MIXED.md",
+    "archive_id": "erh-unbalanced-mixed-primes-20261208/SIGNED_SMOOTH_AND_MIXED.md",
+    "scope": "selected written research result",
+    "original_sha256": "1f5474a56f6c3e7216062a2e302d26be562f846b9ced268fc1d9757802e92694",
+    "released_sha256": "071e46d26df1999ae065c6d12fd679bee28693599b45f0e3035db76f88132f86",
+    "bundled_references": [
+      "research/campaigns/erh-squarefree-band-orders-20261208/DIRECT_LATE_WINDOWS.md",
+      "research/campaigns/erh-squarefree-band-orders-20261208/SIGNED_BAND_COUNT.md",
+      "research/campaigns/erh-unbalanced-mixed-primes-20261208/AUXILIARY_FREE_TRANSFER.md",
+      "research/campaigns/erh-unbalanced-mixed-primes-20261208/FIRST_MIXED_LAYER.md",
+      "research/campaigns/erh-unbalanced-mixed-primes-20261208/ROUGH_RESIDUE_SHARE.md"
+    ],
+    "archive_references": []
+  }
+]

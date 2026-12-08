@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "Dedekind ERH research"
+message: "Please cite the version of the research snapshot you used."
+authors:
+  - family-names: "Oliaei"
+    given-names: "Erfan"
+version: "0.1.0"
+date-released: "2026-12-08"
+repository-code: "https://github.com/erfano1991/dedekind-erh-research"
+url: "https://github.com/erfano1991/dedekind-erh-research/releases/tag/v0.1.0"
+abstract: "Analytic criteria for zeros of Dedekind zeta functions, signed arithmetic estimates for the discriminant minus 23 cubic case, and reproducible finite Lean checks."

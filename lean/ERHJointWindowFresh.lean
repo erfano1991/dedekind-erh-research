@@ -1,0 +1,14 @@
+import ERHJointWindowAudit
+
+#print axioms ERHJointWindowAudit.squareParity
+#print axioms ERHJointWindowAudit.frobeniusArithmetic
+#print axioms ERHJointWindowAudit.parityEuler
+#print axioms ERHJointWindowAudit.localCorrectionCleared
+#print axioms ERHJointWindowAudit.correctionThroughDegreeFour
+#print axioms ERHJointWindowAudit.normParityUnique
+#print axioms ERHJointWindowAudit.poleBoundary
+#print axioms ERHJointWindowAudit.firstCofactorGain
+#print axioms ERHJointWindowAudit.cofactorLine
+#print axioms ERHJointWindowAudit.residueLine
+#print axioms ERHJointWindowAudit.halfPeriodPhase
+#print axioms ERHJointWindowAudit.besselSpectralReal
